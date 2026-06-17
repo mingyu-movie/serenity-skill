@@ -1,0 +1,59 @@
+{
+  "ticker": "RMD (ASX / NYSE)",
+  "company": "ResMed Inc.",
+  "market": "Australia (ASX) / US (NYSE), dual-listed",
+  "notes": "Serenity bottleneck lens applied to a downstream branded device + consumables + cloud company. Ratings 0-5. Honest result: ResMed is a high-quality compounder, NOT a classic upstream chokepoint, so it scores mid on a scorecard built to find scarce layers.",
+  "factors": {
+    "demand_inflection": 3,
+    "architecture_coupling": 4,
+    "chokepoint_severity": 2,
+    "supplier_concentration": 4,
+    "expansion_difficulty": 4,
+    "evidence_quality": 5,
+    "valuation_disconnect": 2,
+    "catalyst_timing": 2
+  },
+  "penalties": {
+    "dilution_financing": 0,
+    "governance": 1,
+    "geopolitics": 1,
+    "liquidity": 0,
+    "hype_risk": 1,
+    "accounting_quality": 0,
+    "cyclicality": 1,
+    "alternative_design_risk": 2
+  },
+  "evidence": [
+    {
+      "claim": "Q3 FY26 revenue $1.43B (+11% headline / +8% cc), non-GAAP EPS $2.86 (+21%), LTM FCF ~$1.75B, net cash ~$996M",
+      "source": "ResMed Q3 FY26 8-K / 10-Q, SEC EDGAR, 2026-04-30",
+      "strength": "primary"
+    },
+    {
+      "claim": "LTM gross margin ~61%, recurring high-margin mask/consumable annuity drives EPS outgrowing revenue",
+      "source": "ResMed filings + StockAnalysis statistics",
+      "strength": "primary"
+    },
+    {
+      "claim": "Global CPAP is a duopoly: ResMed ~28%, Philips ~30%, F&P third; Philips still not fully back in US after 2021 recall",
+      "source": "Sleep apnea device market reports (GlobeNewswire) + trade press",
+      "strength": "media"
+    },
+    {
+      "claim": "GLP-1 patients 11% more likely to initiate PAP; resupply +3.1% (yr1) / +6.2% (yr3) — company frames GLP-1 as tailwind not threat",
+      "source": "ResMed 3-year real-world data, investor communications / HME News",
+      "strength": "analysis"
+    },
+    {
+      "claim": "Forward PE ~19, EV/EBITDA ~16, PEG ~1.4 — already pricing GLP-1 as a tailwind, limited valuation disconnect",
+      "source": "StockAnalysis / market aggregators, June 2026",
+      "strength": "media"
+    }
+  ],
+  "what_could_weaken_view": [
+    "GLP-1 weight loss permanently shrinks the mild/moderate OSA funnel over 3-5 years (real alternative-design risk)",
+    "Philips fully returns to US sleep market, restoring price competition and eroding ResMed's recall-era share gains",
+    "Valuation already embeds the GLP-1 tailwind narrative; reversion to 'neutral' leaves no cushion",
+    "Leadership transition (announced Q3 FY26) execution risk over the next 1-2 quarters"
+  ]
+}
