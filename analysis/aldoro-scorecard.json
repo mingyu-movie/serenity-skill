@@ -1,0 +1,59 @@
+{
+  "ticker": "ARN (ASX)",
+  "company": "Aldoro Resources",
+  "market": "Australia (ASX)",
+  "notes": "Serenity bottleneck lens on a pre-revenue critical-minerals EXPLORER. Key distinction: the COMMODITIES (niobium, magnet rare earths) sit on genuine geopolitical chokepoints, but the COMPANY is far upstream of that chokepoint - an undeveloped Namibian carbonatite deposit, cash-poor, funded by serial dilution. It benefits from the theme; it does not control or supply the scarce layer. Score is intentionally harsh because the scorecard hunts for scarce-layer control + financeability, not geological promise.",
+  "factors": {
+    "demand_inflection": 3,
+    "architecture_coupling": 1,
+    "chokepoint_severity": 3,
+    "supplier_concentration": 2,
+    "expansion_difficulty": 2,
+    "evidence_quality": 3,
+    "valuation_disconnect": 2,
+    "catalyst_timing": 3
+  },
+  "penalties": {
+    "dilution_financing": 5,
+    "governance": 2,
+    "geopolitics": 2,
+    "liquidity": 3,
+    "hype_risk": 4,
+    "accounting_quality": 1,
+    "cyclicality": 2,
+    "alternative_design_risk": 2
+  },
+  "evidence": [
+    {
+      "claim": "Kameelburg (Namibia, 85% owned) maiden MRE: 279.9Mt @ 2.45% TREO-equiv (0.5% cutoff); high-grade 136.5Mt @ 2.93% TREO-equiv (1.0% cutoff). Large carbonatite REE-Nb-Sr system",
+      "source": "Aldoro ASX announcements / Discovery Alert / Smallcaps, 2026",
+      "strength": "primary"
+    },
+    {
+      "claim": "Phase II drilling complete (15 holes, 7,190m); updated MRE pending. Recent hit DD008G 318.3m @ 1.51% TREO, 4.90% SrCO3, 0.21% Nb2O5 (12 Jun 2026)",
+      "source": "Mining Weekly / TipRanks / Aldoro ASX, Jun 2026",
+      "strength": "primary"
+    },
+    {
+      "claim": "Market cap ~A$103M, share price ~A$0.44 (May 2026); group cash only ~A$932K in recent filing",
+      "source": "Stockopedia / StockAnalysis / market aggregators",
+      "strength": "media"
+    },
+    {
+      "claim": "Serial 2026 equity issuance (multiple ASX quotation applications); shareholder approval Mar 2026 for equity financing; prior trading suspension noted",
+      "source": "Globe and Mail / Tipranks / Ainvest, 2026",
+      "strength": "media"
+    },
+    {
+      "claim": "Other projects: Niobe & Wyemandoo (Li-Rb-Ta, WA) and Narndee (Ni-Cu-PGE, WA) - all exploration stage",
+      "source": "Aldoro company site",
+      "strength": "media"
+    }
+  ],
+  "what_could_weaken_view": [
+    "Cash ~A$932K means continued heavy dilution before any economic study - existing holders get diluted regardless of drill success",
+    "No metallurgy / recovery / scoping economics disclosed yet - carbonatite REE + Sr + Nb separation can be hard and costly; basket may be LREE-heavy (cheap La/Ce) rather than magnet REE",
+    "Far-upstream timeline: many years and large capex from deposit to production; Namibia permitting + sovereign risk",
+    "Critical-minerals junior sentiment is news/HotCopper-driven; price can de-rate fast when newsflow pauses or REE prices stay soft"
+  ]
+}
