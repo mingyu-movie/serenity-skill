@@ -1,0 +1,59 @@
+{
+  "ticker": "INSP (NYSE)",
+  "company": "Inspire Medical Systems",
+  "market": "US (NYSE)",
+  "notes": "Serenity bottleneck lens. Inspire makes the implantable hypoglossal nerve stimulator (HGNS) - the surgical alternative to CPAP. Key Serenity insight: Inspire controls a genuinely scarce clinical/IP layer, but the BINDING constraint sits upstream in CPT-coding / Medicare reimbursement, which it does NOT control. That broke in Q1 2026.",
+  "factors": {
+    "demand_inflection": 3,
+    "architecture_coupling": 3,
+    "chokepoint_severity": 4,
+    "supplier_concentration": 4,
+    "expansion_difficulty": 4,
+    "evidence_quality": 5,
+    "valuation_disconnect": 4,
+    "catalyst_timing": 3
+  },
+  "penalties": {
+    "dilution_financing": 1,
+    "governance": 1,
+    "geopolitics": 0,
+    "liquidity": 0,
+    "hype_risk": 1,
+    "accounting_quality": 0,
+    "cyclicality": 1,
+    "alternative_design_risk": 4
+  },
+  "evidence": [
+    {
+      "claim": "Q1 2026 revenue $204.6M, +1.6% YoY - collapse from ~50% historical CAGR; adj EPS $0.10 (beat); gross margin 86.5%",
+      "source": "Inspire Q1 2026 release, GlobeNewswire / SEC, 2026-05-04",
+      "strength": "primary"
+    },
+    {
+      "claim": "2026 guidance slashed: revenue $825-875M (DOWN 4-10% vs 2025) from $950M-1B; adj EPS $0.75-1.25 from $1.85-2.35",
+      "source": "Inspire Q1 2026 guidance update",
+      "strength": "primary"
+    },
+    {
+      "claim": "Cause: CPT code used for ~10,000 Inspire V cases in 2025 no longer reimbursable for Medicare; centers paused authorizations; WISeR AI prior-auth pilot (6 states, Jan 2026) adding denials",
+      "source": "Q1 2026 call + MassDevice / StockStory deep dive",
+      "strength": "primary"
+    },
+    {
+      "claim": "US near-monopoly in HGNS, but Nyxoah Genio (bilateral stim, full-body MRI) entering US; Nyxoah suing Inspire alleging Inspire IV/V infringe 3 patents",
+      "source": "Neurotech Reports / IIPRD patent coverage",
+      "strength": "media"
+    },
+    {
+      "claim": "Market cap ~$2.69B, stock ~$42, PE ~11x vs healthcare-device peers ~78x; recent PT cuts (Truist $50, Stifel $65)",
+      "source": "StockAnalysis / Simply Wall St / ChartMill, June 2026",
+      "strength": "media"
+    }
+  ],
+  "what_could_weaken_view": [
+    "Reimbursement/CPT coding does NOT normalize through 2026 - the binding constraint stays broken and the funnel stays frozen",
+    "Nyxoah US approval + patent win erodes the monopoly faster than expected",
+    "WISeR AI prior-auth model expands beyond the 6 pilot states, structurally raising denial rates for elective implants",
+    "GLP-1 + improving CPAP adherence shrink the pool of CPAP-intolerant patients who are Inspire's core market"
+  ]
+}
