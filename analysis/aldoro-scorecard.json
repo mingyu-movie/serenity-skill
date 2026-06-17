@@ -9,7 +9,7 @@
     "chokepoint_severity": 3,
     "supplier_concentration": 2,
     "expansion_difficulty": 2,
-    "evidence_quality": 3,
+    "evidence_quality": 4,
     "valuation_disconnect": 2,
     "catalyst_timing": 3
   },
@@ -25,13 +25,18 @@
   },
   "evidence": [
     {
-      "claim": "Kameelburg (Namibia, 85% owned) maiden MRE: 279.9Mt @ 2.45% TREO-equiv (0.5% cutoff); high-grade 136.5Mt @ 2.93% TREO-equiv (1.0% cutoff). Large carbonatite REE-Nb-Sr system",
-      "source": "Aldoro ASX announcements / Discovery Alert / Smallcaps, 2026",
+      "claim": "Kameelburg (Namibia, 85% owned) MRE upgraded to 597.07Mt @ 2.49% TREO-equiv (0.5% cutoff); HG subset 312.65Mt @ 2.87%. NOTE: 2.49% equiv = only 1.18% actual TREO + 0.20% Nb + 201ppm Mo - headline ~2x inflated by credits",
+      "source": "Aldoro ASX 26-Sep-2025 + Q1 2026 updates / TipRanks / Extractor",
       "strength": "primary"
     },
     {
-      "claim": "Phase II drilling complete (15 holes, 7,190m); updated MRE pending. Recent hit DD008G 318.3m @ 1.51% TREO, 4.90% SrCO3, 0.21% Nb2O5 (12 Jun 2026)",
-      "source": "Mining Weekly / TipRanks / Aldoro ASX, Jun 2026",
+      "claim": "Basket quality GOOD: NdPr = 21% of TREO (top-quartile for hard-rock), >1Mt contained NdPr; metallurgy de-risked with 72% REE recovery testwork. Equiv prices: 1% TREO US$60, 0.1% Nb2O5 US$55.02, 0.1% Mo US$56.45",
+      "source": "Discovery Alert / Kalkine / Mining.com.au, 2025-2026",
+      "strength": "primary"
+    },
+    {
+      "claim": "Also world's largest strontium resource ~596Mt @ 2.17% Sr (Sr is a niche, low-value, oversupplied market - 'largest' != valuable); Phase II drilling complete, further MRE update pending",
+      "source": "TipRanks / Smallcaps / Mining Weekly, 2026",
       "strength": "primary"
     },
     {
@@ -52,8 +57,8 @@
   ],
   "what_could_weaken_view": [
     "Cash ~A$932K means continued heavy dilution before any economic study - existing holders get diluted regardless of drill success",
-    "No metallurgy / recovery / scoping economics disclosed yet - carbonatite REE + Sr + Nb separation can be hard and costly; basket may be LREE-heavy (cheap La/Ce) rather than magnet REE",
-    "Far-upstream timeline: many years and large capex from deposit to production; Namibia permitting + sovereign risk",
+    "Actual TREO is only ~1.18% - the 2.49% headline leans on Nb/Mo credits; project economics now hinge on selling Nb + Sr co-products, not just REE",
+    "Far-upstream timeline: many years and large capex from deposit to production; Namibia permitting + sovereign risk; no scoping study/economics yet",
     "Critical-minerals junior sentiment is news/HotCopper-driven; price can de-rate fast when newsflow pauses or REE prices stay soft"
   ]
 }

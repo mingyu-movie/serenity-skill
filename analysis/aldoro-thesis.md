@@ -12,6 +12,17 @@ Time horizon: **Multi-year** to production; **near-term** newsflow only
 
 Scorecard: **7 / 100 — "Early lead or low priority."** That brutal number is the honest output of a *bottleneck-and-financeability* lens, not a verdict on the rocks. The geology is genuinely interesting; the equity scores low because the company is far upstream of the chokepoint, cash-poor, and diluting.
 
+## Update (2026-06-17): the REO basket question, resolved
+
+The basket split — my single biggest open question — now has answers, and they cut **both** ways:
+
+- **Good**: NdPr (the magnet REE that actually carries the value) is **~21% of TREO — top-quartile for hard-rock deposits**, with >1Mt contained NdPr. This is NOT a cheap-La/Ce dump; the basket is genuinely magnet-relevant.
+- **Good**: metallurgy partly de-risked — **72% REE recovery** in early testwork (was previously undisclosed).
+- **Caveat**: the headline grade is **~2x inflated by credits**. The "2.49% TREO-equivalent" is only **1.18% actual TREO** + 0.20% Nb + 201ppm Mo. Project economics now lean on **selling niobium and strontium co-products**, not REE alone.
+- **Scale**: resource upgraded well beyond the maiden figure to **597Mt @ 2.49% TREO-equiv** (HG subset 312.65Mt @ 2.87%), plus the world's largest strontium resource (~596Mt @ 2.17% Sr — though strontium is a niche, oversupplied, low-value market, so "largest" ≠ "valuable").
+
+Net effect on the scorecard: evidence quality rose (3→4), nudging the score to **10/100**. The rocks got better; the **financing/dilution/liquidity profile did not** — and that is what still dominates the equity-investment verdict.
+
 ## The one distinction that matters
 
 The **commodities** Aldoro is chasing — niobium and magnet rare earths — sit on real geopolitical chokepoints (niobium ~90% Brazil/CBMM; magnet REE separation dominated by China). The **company** does not. ARN owns an undeveloped Namibian carbonatite with a maiden resource and ~A$932K of cash. It *benefits from the theme*; it does not control or supply the scarce layer. In Serenity terms it is "mainly has a story (with real geological optionality)," not "controls the scarce layer."
